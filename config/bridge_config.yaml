@@ -29,12 +29,6 @@
   gz_type_name: "gz.msgs.Model"
   direction: GZ_TO_ROS
 
-- gz_topic_name: "Archimede/joint_states"   # this is for the joints_state_publisher
-  ros_topic_name: "joint_states"
-  ros_type_name: "sensor_msgs/msg/JointState"
-  gz_type_name: "gz.msgs.Model"
-  direction: GZ_TO_ROS
-
 - topic_name: "Archimede/cmd_vel_motors"
   ros_type_name: "actuator_msgs/msg/Actuators"
   gz_type_name: "gz.msgs.Actuators"
